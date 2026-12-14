@@ -1,0 +1,14 @@
+#API KEYS
+api_key.env
+.env
+
+#PYTHON CACHE
+__pycache__/
+*.pyc
+
+#VIRTUAL ENVIRONMENT
+venv/
+
+#BUILD OUTPUT
+build/
+dist/
