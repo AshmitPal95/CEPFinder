@@ -1,0 +1,11 @@
+[project]
+name="cepfinder"
+version="1.0.0"
+description="AI-Powered app to find top rated blue-collar professionals(carpenters,electricians,plumbers) in your area"
+
+[tool.flet]
+org="com.ashmitpal"
+app_icon ="assets/app_icon_image.png"
+
+[tool.flet.app]
+path="."

@@ -10,7 +10,7 @@ async def wait(page):
 def main(page: flet.Page):
     page.vertical_alignment=flet.MainAxisAlignment.CENTER
     page.horizontal_alignment=flet.CrossAxisAlignment.CENTER
-    page.add(flet.Image("assets/app_icon_image.png",width=200,height=200),flet.ProgressRing(width=50,height=50),flet.Text("Powered by Google Gemini",color="grey"))
+    page.add(flet.Image(src="assets/app_icon_image.png",width=200,height=200),flet.ProgressRing(width=50,height=50),flet.Text("Powered by Google Gemini",color="grey"))
     page.update()
 
     page.run_task(wait,page)
